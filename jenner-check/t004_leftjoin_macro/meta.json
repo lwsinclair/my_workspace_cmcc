@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_leftjoin_macro",
+  "source_file": "sas/shortcuts.sas",
+  "source_blob_sha": "f9b481b667ec6ffd55482be4c43b463de0ba5cc1",
+  "source_commit": "8f2ab3e4d73cb8e623ee7ff0bd17ee4c09944030",
+  "tier": "real_data",
+  "notes": "leftjoin macro from shortcuts.sas exercised with inline mock user and plan_fee tables. External libname references (shiyang, fengtao) replaced with inline DATA step data. Demonstrates PROC SQL left join pattern used throughout the CMCC 5G pipeline."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_date_calculations",
+  "source_file": "sas/my_date.sas",
+  "source_blob_sha": "2634cb65b3d201b5ffb69538c533a82750a81f6f",
+  "source_commit": "8f2ab3e4d73cb8e623ee7ff0bd17ee4c09944030",
+  "tier": "real_data",
+  "notes": "Date calculation and format utility using DATA _NULL_ + CALL SYMPUT + INTNX/INTCK. Produces macro variables for date ranges used in downstream telecom pipeline scripts. No data needed, runs standalone."
+}

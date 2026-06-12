@@ -1,0 +1,9 @@
+                                               CMCC Format Demonstration                                                
+
+  Obs  DAYS_LOCAL    DOU_MB       MOU_MIN  COMM_VOL
+    1       local   <=100MB    (10-50min]        >0
+    2       local  100MB-1G   (50-100min]      zero
+    3       local       >1G  (100-300min]        >0
+    4       local      zero     [0-10min]      zero
+
+

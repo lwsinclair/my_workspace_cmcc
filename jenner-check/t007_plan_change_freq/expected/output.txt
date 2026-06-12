@@ -1,0 +1,33 @@
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+change_type    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0                      3     30.00            3        30.00
+3                      3     30.00            6        60.00
+1                      2     20.00            8        80.00
+2                      2     20.00           10       100.00
+                                                   The FREQ Procedure
+
+                                                  Cumulative    Cumulative
+plan_offer_id_202006    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------
+501                             3    100.00            3       100.00
+
+                                                Cumulative    Cumulative
+plan_offer_id_next    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+502                           2     66.67            2        66.67
+501                           1     33.33            3       100.00
+                                                   The FREQ Procedure
+
+                                                  Cumulative    Cumulative
+plan_offer_id_202006    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------
+501                             2    100.00            2       100.00
+
+                                                Cumulative    Cumulative
+plan_offer_id_next    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+601                           2    100.00            2       100.00
+

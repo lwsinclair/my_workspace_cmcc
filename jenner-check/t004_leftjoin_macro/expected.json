@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-12T12:09:04Z",
+  "_captured_run_id": "r_019ebbbe2aae7fe0a38b1d95029e39dd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table user_with_fee created.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

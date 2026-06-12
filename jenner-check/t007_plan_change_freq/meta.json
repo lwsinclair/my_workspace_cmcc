@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_plan_change_freq",
+  "source_file": "5G/plan_change.sas",
+  "source_blob_sha": "b90d29c7c05b6a36b24a7a67b57af2112b92045e",
+  "source_commit": "8f2ab3e4d73cb8e623ee7ff0bd17ee4c09944030",
+  "tier": "real_data",
+  "notes": "5G plan change classification and PROC FREQ analysis. External libname share_yy and macro variable pre_month replaced with inline mock data. Preserves change_type=0/1/2/3 classification logic (5G-to-5G, non-5G-to-5G, etc.) and PROC FREQ frequency tables."
+}

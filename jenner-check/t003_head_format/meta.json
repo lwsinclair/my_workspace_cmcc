@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_head_format",
+  "source_file": "sas/head_format.sas",
+  "source_blob_sha": "b9840cd6f94acfec6a1b4d46caac4060adeaa301",
+  "source_commit": "8f2ab3e4d73cb8e623ee7ff0bd17ee4c09944030",
+  "tier": "real_data",
+  "notes": "PROC FORMAT definitions for telecom user segmentation: days local, data usage (dou), minutes of use (mou), and communications volume. Small inline demo dataset added to exercise the formats via PROC PRINT."
+}

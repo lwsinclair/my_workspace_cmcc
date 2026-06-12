@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_dataset_exprev",
+  "source_file": "sas/dataset.sas",
+  "source_blob_sha": "ed673dfafba75af5214e24e5edde983b3d501deb",
+  "source_commit": "8f2ab3e4d73cb8e623ee7ff0bd17ee4c09944030",
+  "tier": "real_data",
+  "notes": "Self-contained DATA step with DATALINES defining an international sales dataset; PROC PRINT exercises var selection and formatting. Input format simplified from column-pointer style to list input for Jenner compatibility."
+}

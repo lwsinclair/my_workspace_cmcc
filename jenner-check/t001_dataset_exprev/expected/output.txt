@@ -1,0 +1,40 @@
+                      Monthly Price Per Unit and Sale Type                     1
+
+  Obs             COUNTRY  PRICE  SALE_TYPE
+    1  Antarctica           92.6  Internet
+
+    2  Puerto Rico          51.2  Catalog
+
+    3  Aruba               123.7  Catalog
+
+    4  Bahamas             113.4  Catalog
+
+    5  Bermuda                41  Catalog
+
+    6  Belize              146.4  In_Store
+
+    7  Canada               11.8  Catalog
+
+    8  Cayman_Islands         71  In_Store
+
+    9  Costa_Rica             53  Internet
+
+   10  Cuba                 42.4  Internet
+
+   11  Dominican_Republic     48  Internet
+
+   12  El_Salvador         266.4  Catalog
+
+   13  Guatemala           144.4  In_Store
+
+   14  Haiti                47.9  Internet
+
+   15  Honduras             66.4  Internet
+
+   16  Jamaica             169.8  In_Store
+
+   17  Mexico              211.8  In_Store
+
+
+
+
